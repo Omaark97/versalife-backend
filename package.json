@@ -1,0 +1,30 @@
+{
+  "name": "versalife-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "healthcare",
+    "rest-api",
+    "jwt",
+    "rbac"
+  ],
+  "author": "Omar Khaled",
+  "license": "ISC",
+  "description": "Backend REST API for VersaLife, a healthcare web application with role-based access control for Admin, Doctor, and Patient users.",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.14.0",
+    "multer": "^1.4.5-lts.2"
+  }
+}
